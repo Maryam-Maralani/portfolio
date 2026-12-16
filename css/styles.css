@@ -944,13 +944,13 @@ button { font: inherit; color: inherit; }
 @media (min-width: 1024px) {
   .case-hero { padding-bottom: 48px; }
   .case-hero__grid {
-    grid-template-columns: minmax(0, 954px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 954px) minmax(240px, 1fr);
     grid-template-areas:
       "crumb  crumb"
       "main   facts"
       "main   mark"
       "skills skills";
-    column-gap: 0;
+    column-gap: 32px;
     row-gap: 0;
     padding-top: 0;
   }
@@ -980,6 +980,9 @@ button { font: inherit; color: inherit; }
 .glance { display: grid; gap: 26px; }
 .glance > div > * + * { margin-top: 14px; }
 @media (min-width: 1024px) { .glance { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; } .glance-section { padding-block: 80px; } }
+
+/* The result, as a box */
+.glance__box { padding: 24px; background: var(--surface); border-radius: var(--r-card); align-self: start; }
 
 /* Haglöfs: my contribution, 2×2 cards + team photo print */
 .contrib-h { display: grid; gap: 32px; }
@@ -1632,7 +1635,7 @@ html:not(.js-anim) .timeline__line::after { transform: scaleX(1); }   /* static 
    Homer case study (brand & content)
    ========================================================================== */
 .mark-word { font-size: 96px; font-weight: 600; line-height: .9; letter-spacing: -.04em; color: var(--surface); }
-@media (min-width: 1024px) { .mark-word { font-size: 132px; margin-top: 8px; } }
+@media (min-width: 1024px) { .mark-word { font-size: min(132px, 7.5vw); margin-top: 8px; } }
 
 /* Hero mosaic: tiles share one height; each grows by its aspect ratio */
 .homer-mosaic { display: flex; gap: 10px; align-items: flex-start; }
