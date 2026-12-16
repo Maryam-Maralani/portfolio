@@ -1947,8 +1947,12 @@ html:not(.js-anim) .timeline__line::after { transform: scaleX(1); }   /* static 
 .case-card__media--photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .case-card__media--photo picture { position: absolute; inset: 0; }
 
-/* Homepage case cards: one pattern, outcome first */
-.case-card__outcome { font-size: clamp(19px, 1.7vw, 24px); font-weight: 500; line-height: 1.3; letter-spacing: -.01em; color: var(--ink); }
-@media (min-width: 1024px) {
-  .case-card--featured .case-card__media { flex: 0 0 55%; aspect-ratio: 4 / 3; }
-}
+/* Homepage case cards: compact, outcome first */
+.case-cards .case-card__body { padding: 20px 24px; gap: 8px; }
+.case-cards .case-card__body > * { margin: 0; }
+.case-cards .case-card__title { font-size: 26px; }
+.case-cards .case-card__outcome { font-size: 17px; line-height: 1.45; color: var(--ink); }
+.case-cards .case-card__cta { margin-top: 6px; }
+@media (min-width: 900px) { .case-card:not(.case-card--featured) .case-card__media { aspect-ratio: 16 / 10; } }
+@media (min-width: 1024px) { .case-cards .case-card--featured .case-card__body { padding: 32px; } }
+.case-cards img[src*="haglofs/card-mockup"] { object-position: 50% 0; }
