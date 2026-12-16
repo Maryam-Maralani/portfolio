@@ -1946,3 +1946,9 @@ html:not(.js-anim) .timeline__line::after { transform: scaleX(1); }   /* static 
 .case-card__media--photo { padding: 0; }
 .case-card__media--photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .case-card__media--photo picture { position: absolute; inset: 0; }
+
+/* Homepage case cards: one pattern, outcome first */
+.case-card__outcome { font-size: clamp(19px, 1.7vw, 24px); font-weight: 500; line-height: 1.3; letter-spacing: -.01em; color: var(--ink); }
+@media (min-width: 1024px) {
+  .case-card--featured .case-card__media { flex: 0 0 55%; aspect-ratio: 4 / 3; }
+}
